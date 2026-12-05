@@ -1,0 +1,22 @@
+# Notebook checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# Large source datasets (kept outside the portfolio; only small result CSVs in outputs/ are kept)
+*.hdf5
+*.h5
+
+# Exported HTML snapshots
+*.html
+
+# Temporary / repair scripts and logs
+_*.py
+_*.txt
+_*.log
+_*.json
+
+# OS / editor files
+.DS_Store
+.idea/
+.vscode/
+__pycache__/
