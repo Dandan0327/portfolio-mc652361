@@ -5,6 +5,11 @@
 # Large source datasets (kept outside the portfolio; only small result CSVs in outputs/ are kept)
 *.hdf5
 *.h5
+*.tsv
+
+# Archives and videos (submitted separately, not in the code portfolio)
+*.zip
+*.mp4
 
 # Exported HTML snapshots
 *.html

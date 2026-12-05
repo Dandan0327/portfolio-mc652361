@@ -27,6 +27,20 @@ TreeSHAP, and reproducible notebook pipelines.
 | [Pandas and DataFrames Exercises](projects/pandas-dataframes/README.md) | DataFrame operations, aggregation, cleaning and summary exercises | `projects/pandas-dataframes/` |
 | [EDA and Visualization](projects/eda-and-visualization/README.md) | Exploratory analysis, statistical charts and Folium maps | `projects/eda-and-visualization/` |
 
+## Coursework Archive
+
+The `coursework/` folder collects the notebooks, scripts and short documents from
+the semester's assignments, pair proposal, bonus exercise, exams and weekly tutorials.
+
+| Folder | Contents |
+| --- | --- |
+| `coursework/assignment01/` | Module 01–06 individual preliminary proposal notebooks (used-car and laptop pricing) |
+| `coursework/assignment02/` | Pair-project proposal notebooks and Module 01–05 labs |
+| `coursework/bonus-assignment03/` | Topic 01–05 pandas / DataFrames bonus notebooks |
+| `coursework/midterm-exam/` | Mid-term exam notebook and supporting scripts |
+| `coursework/final-exam/` | Final exam notebooks (Paper 02, Paper 03 Q1–Q2) |
+| `coursework/weekly-practices/` | Week 1–8 tutorial and sugex practice notebooks |
+
 ## Coursework Snapshot
 
 | Item | Due | Deliverables |
@@ -49,7 +63,7 @@ full item-by-item list.
 ## Contact
 
 - GitHub: [https://github.com/Dandan0327](https://github.com/Dandan0327)
-- Email: `mc652361@um.edu.mo`
+- Email: `mc65236@um.edu.mo`
 
 ---
 
