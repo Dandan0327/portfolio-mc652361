@@ -48,8 +48,8 @@ full item-by-item list.
 
 ## Contact
 
-- GitHub: `https://github.com/<your-github-username>` *(replace with your GitHub username)*
-- Email: `<your-email@um.edu.mo>` *(replace with your email)*
+- GitHub: [https://github.com/Dandan0327](https://github.com/Dandan0327)
+- Email: `mc652361@um.edu.mo`
 
 ---
 
